@@ -1,0 +1,2 @@
+# Private uploads: never served directly. Files are delivered by download.php after a permission check.
+Require all denied

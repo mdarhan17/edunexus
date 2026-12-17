@@ -1,0 +1,10 @@
+# EduNexus
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "\.(sql|md|log|ini)$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+ErrorDocument 403 "Access denied"
